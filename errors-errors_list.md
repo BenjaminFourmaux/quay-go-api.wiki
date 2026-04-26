@@ -2,7 +2,7 @@
 
 List of all API error and their descriptions.
 
-Errors are formatting in JSON following the [error models](models/error).
+Errors are formatting in JSON following the [error models](models-error.md).
 
 For specific endpoints/entities errors, the error `code` is prefixed with the endpoint/entity name.
 

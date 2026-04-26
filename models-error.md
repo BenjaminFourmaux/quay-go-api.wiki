@@ -9,7 +9,7 @@ JSON format of an API error
 | `code` | Error code, name of the error | `string` |
 | `message` | Error message indicate what's wrong | `string` |
 
-See [Errors List](errors/errors-list) for more details about different error code.
+See [Errors List](errors-errors_list.md) for more details about different error code.
 
 ## Example
 An exemple of `message_invalid_severity` error when enter an invalid Message severity
