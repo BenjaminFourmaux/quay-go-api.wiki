@@ -17,13 +17,13 @@
 	* [Error](models-error)
 	* Message
 		* [Message](models-message-message)
-		* [CreateMessage](models-message-create_message)
-		* [Update](models-message-update_message)
+		* [Create Message](models-message-create_message)
+		* [Update Message](models-message-update_message)
 	* Organization
 		* [Organisation](models-organization-organization)
 	* User
 		* [User](models-user-user)
-		* [UserLogin](models-user-user_login)
+		* [User Login](models-user-user_login)
 * Errors
 	* [Errors list](errors-errors_list)
 * Examples

@@ -41,3 +41,12 @@ Happen when call a protected endpoints (all endpoints) without credentials (OAut
 | HTTP code | `401` |
 | code | `unauthorized` |
 | message | You cannot perform this action because your haven't provided a authentication token |
+
+## internal server error
+Lambda API error
+
+| | |
+| - | - |
+| HTTP code | `500` |
+| code | `internal_server_error` |
+| message | A internal server error occurred | token |
