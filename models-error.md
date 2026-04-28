@@ -1,6 +1,6 @@
 # Error Model
 
-JSON format of an API error
+JSON object for an API error
 
 ## Fields
 | Name | Description | Type |

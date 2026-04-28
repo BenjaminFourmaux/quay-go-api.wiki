@@ -1,6 +1,6 @@
 # Update Message Model
 
-JSON format for an input model for update a Message
+JSON object for an input model for update a Message
 
 ## Fields
 | Name | Description | Type |

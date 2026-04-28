@@ -1,6 +1,6 @@
 # Create Message Model
 
-JSON format for an input model for create a Message
+JSON object for an input model for create a Message
 
 ## Fields
 | Name | Description | Type |

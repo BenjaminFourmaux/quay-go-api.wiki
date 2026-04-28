@@ -1,6 +1,6 @@
 # Message Model
 
-JSON format for a Message
+JSON object for a Message
 
 ## Fields
 | Name | Description | Type |

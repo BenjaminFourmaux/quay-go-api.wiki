@@ -25,4 +25,3 @@ Return an `HTTP 200` with the list of [messages](./models-message-message)
 ## Errors
 - [`401 - Unauthorized`](./errors-errors_list#unauthorized)
 - [`500 - Internal Server Error`](./errors-errors_list#internal-server-error)
-r
