@@ -11,7 +11,7 @@ PATCH http://localhost:3000/api/v1/messages/{uuid}
 - `uuid` : UUID of the message to update
 
 ## Body
-JSON body following the model [update message](./models-message-update_message)
+JSON body following the model [update message](models-message-update_message)
 
 ```json
 {
@@ -21,7 +21,7 @@ JSON body following the model [update message](./models-message-update_message)
 ```
 
 ## Response
-Return an `HTTP 200` with the created [message](./models-message-message)
+Return an `HTTP 200` with the created [message](models-message-message)
 ```json
 {
 	"content": "Maintenance scheduled for _June 23_",
@@ -32,5 +32,6 @@ Return an `HTTP 200` with the created [message](./models-message-message)
 ```
 
 ## Errors
-- [`401 - Unauthorized`](./errors-errors_list#unauthorized)
-- [`500 - Internal Server Error`](./errors-errors_list#internal-server-error)
+- [`400 - message_invalid_severity`](errors-errors_list#message_invalid_severity)
+- [`401 - Unauthorized`](errors-errors_list#unauthorized)
+- [`500 - Internal Server Error`](errors-errors_list#internal-server-error)

@@ -14,5 +14,5 @@ DELETE http://localhost:3000/api/v1/messages/{uuid}
 Return an `HTTP 204` no content  
 
 ## Errors
-- [`401 - Unauthorized`](./errors-errors_list#unauthorized)
-- [`500 - Internal Server Error`](./errors-errors_list#internal-server-error)
+- [`401 - Unauthorized`](errors-errors_list#unauthorized)
+- [`500 - Internal Server Error`](errors-errors_list#internal-server-error)

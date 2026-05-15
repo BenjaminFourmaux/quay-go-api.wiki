@@ -1,5 +1,5 @@
-# Create message
-Get the list of actual messages displayed
+# Create Message
+Create a new message to display on WebUI
 
 ## Methods
 ![](https://img.shields.io/badge/-POST-green)
@@ -31,5 +31,6 @@ Return an `HTTP 201` with the created [message](./models-message-message)
 ```
 
 ## Errors
+- [`400 - message_invalid_severity`](errors-errors_list#message_invalid_severity)
 - [`401 - Unauthorized`](./errors-errors_list#unauthorized)
 - [`500 - Internal Server Error`](./errors-errors_list#internal-server-error)

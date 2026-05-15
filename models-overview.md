@@ -12,7 +12,7 @@ All models structure used in the API
 - [Update Message](./models-message-update_message)
 
 ## Organization
-- [Organization](./models-organization-organization)
+- [Organization](models-organization-user_organization.md)
 
 ## User
 - [User](./models-user-user)

@@ -9,6 +9,13 @@ Get the list of actual messages displayed
 GET http://localhost:3000/api/v1/messages
 ```
 
+## Params
+Available URL parameters
+
+| name | description | value |
+| ---- | ----------- | ----- |
+| `severity` | (Optional) Filter on severity | `info`, `warning` or `error` | 
+
 ## Response
 Return an `HTTP 200` with the list of [messages](./models-message-message)
 ```json
