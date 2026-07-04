@@ -4,7 +4,7 @@ Endpoints to manage messages (formal name is global messages) displayed as boost
 
 ## Endpoints available
 
-- [List Messages](endpoints-messages-list_messages)
-- [Create Message](endpoints-messages-create_message)
-- [Update Message](endpoints-messages-update_message)
-- [Delete Message](endpoints-messages-delete_message)
+- [List Messages](endpoints-messages-list)
+- [Create Message](endpoints-messages-create)
+- [Update Message](endpoints-messages-update)
+- [Delete Message](endpoints-messages-delete)

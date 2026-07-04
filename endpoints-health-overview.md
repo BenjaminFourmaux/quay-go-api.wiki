@@ -5,4 +5,4 @@ That not include dependencies (databases).
 
 ## Endpoints available
 
-- [Get_health](endpoints-health-get_health)
+- [Get Health](endpoints-health-get)

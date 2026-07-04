@@ -6,7 +6,7 @@ Team members can be regular users or robot accounts. Members can be added to a t
 
 ## Endpoints available
 
-- [List Team Members](./endpoints-members-list_members)
-- [Add Team Member](./endpoints-members-add_member)
-- [Remove Team Member](./endpoints-members-remove_member)
+- [List Team Members](./endpoints-members-list)
+- [Add Team Member](./endpoints-members-add)
+- [Remove Team Member](./endpoints-members-remove)
 
