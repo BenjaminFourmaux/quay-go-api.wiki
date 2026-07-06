@@ -52,6 +52,8 @@
 		* [Create Team](models-team-create_team)
 		* [Update Team](models-team-update_team)
 		* [Team Member](models-team-member)
+	* Repository
+		* [Repository](models-repository-repository)
 	* User
 		* [User](models-user-user)
 		* [User Login](models-user-user_login)
