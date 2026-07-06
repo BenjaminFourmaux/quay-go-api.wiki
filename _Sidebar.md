@@ -32,7 +32,6 @@
 		* [Get Repository](endpoints-repository-get)
 		* [Update Repository](endpoints-repository-update)
 		* [Delete Repository](endpoints-repository-delete)
-		* [Change Repository Visibility](endpoints-repository-change_visibility)
 	* [Users](endpoints-users-overview)
 			* [Get current User](endpoints-users-get-current-user)
 * [Models](models-overview)
@@ -54,6 +53,11 @@
 		* [Team Member](models-team-member)
 	* Repository
 		* [Repository](models-repository-repository)
+		* [Repository Details](models-repository-repository_details)
+		* [Repository Tag](models-repository-repository_tag)
+		* [Repository State](models-repository-repository_stat)
+		* [Create Repository](models-repository-create_repository)
+		* [Update Repository](models-repository-update_repository)
 	* User
 		* [User](models-user-user)
 		* [User Login](models-user-user_login)
