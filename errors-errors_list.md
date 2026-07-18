@@ -188,3 +188,24 @@ Happens when you try to find or create a repository with a non existant namespac
 | code | `repository_namespace_not_found` |
 | message | The namespace '{namespace}' does not exist. Provide a valid user or organization name |
 
+## Repository Permission errors
+Repository permission-related errors
+
+### repository_permission_not_found
+Happens when getting/updating/deleting a non-existing repository permission for a User or a Team
+
+| | |
+| - | - |
+| HTTP code | `404` |
+| code | `repository_permission_not_found` |
+| message | Repository permission not found for {user|team} : '{name}' |
+
+### repository_permission_role_invalid
+Happens when updating a repository permission with invalide role name
+
+| | |
+| - | - |
+| HTTP code | `400` |
+| code | `repository_permission_role_invalid` |
+| message | Repository permission role '{invalid_role}' is invalid. Valid roles are 'admin', 'write', and 'read' |
+

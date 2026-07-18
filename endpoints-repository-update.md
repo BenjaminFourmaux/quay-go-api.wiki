@@ -21,7 +21,7 @@ JSON body following the model [update repository](models-repository-update_repos
 ```
 
 ## Response
-Return an `HTTP 201` with the created [repository](models-repository-repository)
+Return an `HTTP 201` with the updated [repository](models-repository-repository)
 ```json
 {
 	"name": "shorts",
