@@ -8,6 +8,34 @@ For specific endpoints/entities errors, the error `code` is prefixed with the en
 
 ## Common errors
 
+### internal_server_error
+Lambda API error
+
+| | |
+| - | - |
+| HTTP code | `500` |
+| code | `internal_server_error` |
+| message | An Internal Server Error was throw |
+
+### unauthorized
+Happens when call a protected endpoints (all endpoints) without credentials (OAuth token in headers)
+
+| | |
+| - | - |
+| HTTP code | `401` |
+| code | `unauthorized` |
+| message | You cannot perform this action because your haven't provided a authentication token |
+
+### insufficient_role
+Happens when trying to execute an action but you have insufficient_role
+
+| | |
+| - | - |
+| HTTP code | `403` |
+| code | `insufficient_role` |
+| message | You cannot perform this action because your haven't correct role |
+
+
 ### invalid_token
 Happens when provide an invalide OAuth token
 
@@ -26,32 +54,13 @@ Happens when account (authenticated via his OAuht token) not have the permission
 | code | `invalid_scope` |
 | message | You not have the required permissions ({list_of_missing_required_permissions}) to perform this action |
 
-### message_invalid_severity
-Happens when you try to create/update a message with an invalid severity 
+### bad_request
 
 | | |
 | - | - |
-| HTTP code | `400` |
-| code | `message_invalid_severity` |
-| message | The provided severity '{wrong_severity}' is invalid. Valid severity levels are: 'info', 'warning', 'error' |
-
-### unauthorized
-Happens when call a protected endpoints (all endpoints) without credentials (OAuth token in headers)
-
-| | |
-| - | - |
-| HTTP code | `401` |
-| code | `unauthorized` |
-| message | You cannot perform this action because your haven't provided a authentication token |
-
-### internal server error
-Lambda API error
-
-| | |
-| - | - |
-| HTTP code | `500` |
-| code | `internal_server_error` |
-| message | A internal server error occurred token |
+| HTTP code | `403` |
+| code | `bad_request` |
+| message | {msg} |
 
 ### invalid_parameter_value
 Happens when you provide invalid value (or value type) in URL parameters
@@ -61,6 +70,24 @@ Happens when you provide invalid value (or value type) in URL parameters
 | HTTP code | `400` |
 | code | `invalid_parameter_value`
 | message | The provided parameter '{param name}' has an invalid value. Allowed values: {list of allowed value} |
+
+### current_user_not_found
+The current user (from token) not found
+
+| | |
+| - | - |
+| HTTP code | `404` |
+| code | `current_user_not_found`
+| message | The current user does not exist |
+
+### request_body_invalid
+The request body is invalid and not respect the model
+
+| | |
+| - | - |
+| HTTP code | `404` |
+| code | `invalid_request_body`
+| message | The request body is invalid |
 
 ## Messages errors
 Messages-related errors
@@ -140,6 +167,84 @@ Happens when you trying to perform an action on an organization without permissi
 | code | `user_not_organization_owner` |
 | message | The user is not the owner of this organization |
 
+
+## Team errors
+team-related errors
+
+### team_not_found
+
+| | |
+| - | - |
+| HTTP code | `404` |
+| code | `team_not_found`
+| message | The team '{teamname}' does not exist |
+
+### team_already_exists
+Happens when you try to create a team in a organization but the team already exist
+
+| | |
+| - | - |
+| HTTP code | `409` |
+| code | `team_already_exists`
+| message | A team with this name already exists |
+
+### team_name_required
+
+| | |
+| - | - |
+| HTTP code | `400` |
+| code | `team_name_required`
+| message | Team name is required |
+
+### team_name_invalid
+Happens when you create a team with an invalid name
+
+| | |
+| - | - |
+| HTTP code | `400` |
+| code | `tem_name_invalid`
+| message | Team name is invalid. Must be alphanumeric, all lowercase, at least 2 characters long and at most 255 characters long |
+
+### team_role_invalid
+Happens when you create/update a team with an invalid role name
+
+| | |
+| - | - |
+| HTTP code | `400` |
+| code | `team_role_invalid`
+| message | Team role is invalid. Must be one of 'member', 'admin' or 'creator' |
+
+## Members errors
+Team member-related errors
+
+### member_already_in_team
+Happens when you try to add a user to a team but there is already in
+
+| | |
+| - | - |
+| HTTP code | `409` |
+| code | `member_already_in_team`
+| message | The user is already a member of this team |
+
+### member_not_in_team
+
+| | |
+| - | - |
+| HTTP code | `409` |
+| code | `member_not_in_team`
+| message | The user is not a member of this team |
+
+## User errors
+User-related errors
+
+### user_not_found
+
+| | |
+| - | - |
+| HTTP code | `404` |
+| code | `user_not_found`
+| message | The user '{username}' does not exist |
+
 ## Repository errors
 Repository-related errors
 
@@ -169,6 +274,14 @@ Happens when provide an invalid repository kind
 | HTTP code | `400` |
 | code | `repository_kind_invalid` |
 | message | Repository kind is invalid. Valid kinds are 'image' and 'application' |
+
+### repository_namespace_invalid
+
+| | |
+| - | - |
+| HTTP code | `400` |
+| code | `repository_namespace_invalid`
+| message | Repository namespace is invalid. Must be alphanumeric, all lowercase, at least 2 characters long and at most 255 characters long |
 
 ### repository_already_exists
 Happens when you trying to create a repository with the same name and namespace from an existing one
@@ -208,4 +321,3 @@ Happens when updating a repository permission with invalide role name
 | HTTP code | `400` |
 | code | `repository_permission_role_invalid` |
 | message | Repository permission role '{invalid_role}' is invalid. Valid roles are 'admin', 'write', and 'read' |
-
