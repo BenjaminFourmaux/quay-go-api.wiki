@@ -321,3 +321,101 @@ Happens when updating a repository permission with invalide role name
 | HTTP code | `400` |
 | code | `repository_permission_role_invalid` |
 | message | Repository permission role '{invalid_role}' is invalid. Valid roles are 'admin', 'write', and 'read' |
+
+## Tag errors
+Tag-related errors
+
+### tag_not_found
+The specified tag is not found in the specified repository
+
+| | |
+| - | - |
+| HTTP code | `404` |
+| code | `tag_not_found` |
+| message | Tag '{tag}' not found in the repository '{repository}' |
+
+### tag_name_invalid
+
+| | |
+| - | - |
+| HTTP code | `400` |
+| code | `tag_name_invalid` |
+| message | Tag '{tag}' is invalid. It must match the pattern '\^[\w][\w.-]{0,127}$' |
+
+### invalid_expiration_date
+
+| | |
+| - | - |
+| HTTP code | `400` |
+| code | `tag_expiration_invalid` |
+| message | Expiration date '{date}' is invalid it must be a future date |
+
+## Manifest errors
+Tag manifest-related errors
+
+### manifest_not_found
+When searching a manifest in a repository with is sha256
+
+| | |
+| - | - |
+| HTTP code | `404` |
+| code | `manifest_not_found` |
+| message | Manifest '{manifest}' not found in the repository '{repository}' |
+
+### manifest_label_not_found
+
+| | |
+| - | - |
+| HTTP code | `404` |
+| code | `manifest_label_not_found` |
+| message | Manifest label '{label id}' not found for manifest {manifest} in the repository '{repository}' |
+
+## Prototype errors
+Prototype-related errors
+
+### protype_not_found
+
+| | |
+| - | - |
+| HTTP code | `404` |
+| code | `prototype_not_found` |
+| message | The Prototype '{prototype uuid}' not found |
+
+### prototype_delegate_kind_invalid
+Happens when you trying to create a new prototype but the kind of the section delegate is invalid
+
+| | |
+| - | - |
+| HTTP code | `400` |
+| code | `prototype_delegate_kind_invalid` |
+| message | Prototype delegate kind '{kind}' is invalid. Valid kinds are 'user' and 'team' |
+
+### prototype_already_exists
+Happens when you trying to insert a prototype but another prototype with same rule (delegate + activating user + scope) already exists.
+
+| | |
+| - | - |
+| HTTP code | `409` |
+| code | `prototype_already_exists` |
+| message | The prototype already exists with id '{uuid}' |
+
+## Quay errors
+Errors when calling the (official) Quay API 
+
+### quay_url_not_set
+Happens when you calling an endpoint that use the official Quay Registry for getting informations but the Quay instance URL is not provide in environment variable in this API
+
+| | |
+| - | - |
+| HTTP code | `500` |
+| code | `quay_url_not_set` |
+| message | QUAY_URL environment variable is not set |
+
+### quay_api_error
+Happens when an error throw in the call to the official Quay API
+
+| | |
+| - | - |
+| HTTP code | `500` |
+| code | `quay_api_error` |
+| message | [HTTP {http error code}] {quay error} |
