@@ -399,6 +399,74 @@ Happens when you trying to insert a prototype but another prototype with same ru
 | code | `prototype_already_exists` |
 | message | The prototype already exists with id '{uuid}' |
 
+## Robot errors
+Robot account-related errors
+
+### robot_name_required
+Create a robot account without a name
+
+| | |
+| - | - |
+| HTTP code | `400` |
+| code | `robot_name_required` |
+| message | Robot name is required |
+
+### robot_name_invalid
+Create a robot account with an invalid name
+
+| | |
+| - | - |
+| HTTP code | `400` |
+| code | `robot_name_invalid` |
+| message | Robot name is invalid. It must follow the pattern: {regex} |
+
+### robot_already_exists
+Create a robot that already exists
+
+| | |
+| - | - |
+| HTTP code | `409` |
+| code | `robot_already_exisits` |
+| message | A robot with the name {name} already exists |
+
+### robot_not_found
+The robot not found
+
+_Variant with ID_
+
+| | |
+| - | - |
+| HTTP code | `404` |
+| code | `robot_not_found` |
+| message | No robot found with the name {name} |
+
+### federation_invalid_issuer
+Create a robot account federation with invalid issuer
+
+| | |
+| - | - |
+| HTTP code | `400` |
+| code | `federation_invalid_issuer` |
+| message | Required Federation issuer is invalid or missing |
+
+### federation_invalid_subject
+Create a robot account federation with an invalid subject
+
+| | |
+| - | - |
+| HTTP code | `400` |
+| code | `federation_invalid_subject` |
+| message | Required Federation subject is invalid or missing |
+
+### federation_issuer_must_be_url
+Create a robot account federation with a non url issuer
+
+| | |
+| - | - |
+| HTTP code | `400` |
+| code | `federation_issuer_must_be_url` |
+| message | Issuer must be a URL (http:// or https://) |
+
 ## Quay errors
 Errors when calling the (official) Quay API 
 
