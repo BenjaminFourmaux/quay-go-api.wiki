@@ -9,7 +9,7 @@ Avatar have 2 type for User and for Organization.
 | `name` | Name of the avatar (username or orgname) | `string` |
 | `hash` | Sha256 hash of the avatar image | `string` |
 | `color` | Hex color of the image background  | `string` |
-| `kind` | Type of the avatar. Can be "user" or "org" | `string` |
+| `kind` | Type of the avatar. Can be `user`, `team` or `org` | `string` |
 
 ## Example
 An exemple of an `avatar` object for user

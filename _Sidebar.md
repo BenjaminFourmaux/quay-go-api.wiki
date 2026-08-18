@@ -116,7 +116,7 @@
 		* [Add Manifest Label](models-manifest-add_manifest_label)
 	* Prototype
 		* [Prototype](models-prototype-prototype)
-		* [Activating User](models-prototyoe-activating_user)
+		* [Activating User](models-prototype-activating_user)
 		* [Delegate](models-prototype-delegate)
 		* [Create Prototype](models-prototype-create_prototype)
 		* [Update Prototype](models-prototype-update_prototype)
