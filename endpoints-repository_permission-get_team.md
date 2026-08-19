@@ -6,7 +6,7 @@ Get repository permission for a team
 
 ## Request
 ```
-GET http://localhost:3000/api/v1/repository/{reposiotry}/permissions/team/{teamname}
+GET http://localhost:3000/api/v1/repository/{repository}/permissions/team/{teamname}
 ```
 - `repository` : Name of the repository with namespace (e.q. `{namespace}/{reponame}`)
 - `teamname` : Name of a team

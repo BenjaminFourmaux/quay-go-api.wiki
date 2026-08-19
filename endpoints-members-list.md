@@ -8,12 +8,8 @@ List all members of a team in an organization with optional filtering
 ```
 GET http://localhost:3000/api/v1/organization/{orgname}/team/{teamname}/members
 ```
-
-### Path Parameters
-| Name | Description | Type | Required |
-|------|-------------|------|----------|
-| `orgname` | Organization name | `string` | Yes |
-| `teamname` | Team name | `string` | Yes |
+- `orgname` : Name of the organization
+- `teamname` : Name of the team
 
 ### Query Parameters
 | Name | Description | Type | Required |

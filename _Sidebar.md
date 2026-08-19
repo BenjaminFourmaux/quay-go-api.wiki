@@ -1,5 +1,6 @@
 # Menu
 * Getting Started
+* [Environment Variables](environment_variables)
 * [Authentication](authentication-overview)
 	* [Roles and Permissions](authentication-roles_and_permissions)
 * [Endpoints](endpoints-overview)
