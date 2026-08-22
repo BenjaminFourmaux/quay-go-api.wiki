@@ -18,4 +18,6 @@ Return an `HTTP 204 - No Content` in case of successful
 
 ## Errors
 - [`401 - Unauthorized`](errors-errors_list#unauthorized)
+- [`404 - Robot Not Found`](errors-errors_list#robot_not_found)
+- [`404 - User Not Found`](errors-errors_list#user_not_found)
 - [`500 - Internal Server Error`](errors-errors_list#internal-server-error)

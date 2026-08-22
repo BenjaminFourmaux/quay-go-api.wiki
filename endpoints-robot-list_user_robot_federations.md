@@ -26,4 +26,6 @@ Return an `HTTP 200` with the list of [Robot Federation](models-robot-robot_fede
 
 ## Errors
 - [`401 - Unauthorized`](errors-errors_list#unauthorized)
+- [`404 - Robot Not Found`](errors-errors_list#robot_not_found)
+- [`404 - Robot Not Found`](errors-errors_list#robot_not_found)
 - [`500 - Internal Server Error`](errors-errors_list#internal-server-error)

@@ -38,5 +38,9 @@ Return an `HTTP 200` with the created [Robot](models-robot-robot)
 ```
 
 ## Errors
+- [`400 - Robot Name Invalid`](errors-errors_list#robot_name_invalid)
+- [`400 - Robot Name Required`](errors-errors_list#robot_name_required)
 - [`401 - Unauthorized`](errors-errors_list#unauthorized)
+- [`404 - User Not Found`](errors-errors_list#user_not_found)
+- [`409 - Robot Already Exists`](errors-errors_list#robot_already_exists)
 - [`500 - Internal Server Error`](errors-errors_list#internal-server-error)

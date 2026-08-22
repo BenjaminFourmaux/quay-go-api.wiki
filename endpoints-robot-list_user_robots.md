@@ -32,4 +32,5 @@ Return an `HTTP 200` with the list of  user's [Robot](models-robot-robot)
 
 ## Errors
 - [`401 - Unauthorized`](errors-errors_list#unauthorized)
+- [`404 - User Not Found`](errors-errors_list#user_not_found)
 - [`500 - Internal Server Error`](errors-errors_list#internal-server-error)

@@ -1,5 +1,5 @@
 # Delete a User Robots
-Create a new robot account for the current user
+Delete an robot account from the current user
 
 ## Methods
 ![](https://img.shields.io/badge/-DELETE-red)
@@ -18,4 +18,6 @@ Return an `HTTP 204 - No Content` in case of successful
 
 ## Errors
 - [`401 - Unauthorized`](errors-errors_list#unauthorized)
+- [`404 - Organization Not Found`](errors-errors_list#organization_not_found)
+- [`404 - Robot Not Found`](errors-errors_list#robot_not_found)
 - [`500 - Internal Server Error`](errors-errors_list#internal-server-error)
