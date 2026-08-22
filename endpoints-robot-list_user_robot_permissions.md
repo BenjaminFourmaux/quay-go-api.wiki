@@ -1,0 +1,32 @@
+# List a User Robot Permissions
+List a user robot account permissions
+
+## Methods
+![](https://img.shields.io/badge/-GET-blue)
+
+## Request
+```
+GET http://localhost:3000/api/v1/user/robots/{robot_shortname}/permissions
+```
+- `robot_shortname` : Shortname (the name without the user/org name prefix) of the robot
+
+## Params
+_No Parameters_
+
+## Response
+Return an `HTTP 200` with the list [Robot Permissions](models-robot-robot_permission)
+```json
+[
+	{
+		"repository": {
+			"name": "youtube",
+			"is_public": true
+		},
+		role: "read"
+	}
+]
+```
+
+## Errors
+- [`401 - Unauthorized`](errors-errors_list#unauthorized)
+- [`500 - Internal Server Error`](errors-errors_list#internal-server-error)

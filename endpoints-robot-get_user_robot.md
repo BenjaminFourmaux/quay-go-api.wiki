@@ -1,0 +1,31 @@
+# Get a User Robot
+Get a user's robot account
+
+## Methods
+![](https://img.shields.io/badge/-GET-blue)
+
+## Request
+```
+GET http://localhost:3000/api/v1/user/robots/{robot_shortname}
+```
+- `robot_shortname` : Shortname (the name without the user/org name prefix) of the robot
+
+## Params
+_No Parameters_
+
+## Response
+Return an `HTTP 200` with the [Robot](models-robot-robot)
+```json
+{
+	"name": "youtube+contentid",
+	"description": "strike all videos",
+	"created": "2026-08-15T16:34:13.753289Z",
+	"last_accessed": null,
+	"token": "TRD3UQWF3IMERP94YH3QZA6S8OKTNE7N622TJTS4M10SNGHFZVBBWJ1FI4YRFB6D",
+	"repositories": null
+}
+```
+
+## Errors
+- [`401 - Unauthorized`](errors-errors_list#unauthorized)
+- [`500 - Internal Server Error`](errors-errors_list#internal-server-error)
