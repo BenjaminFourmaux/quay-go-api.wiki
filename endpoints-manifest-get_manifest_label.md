@@ -28,5 +28,10 @@ Return an `HTTP 200` with the [manifest labels](models-manifest-manifest_label)
 ```
 
 ## Errors
+- [`400 - Repository Invalid`](errors-errors_list#repository_invalid)
 - [`401 - Unauthorized`](errors-errors_list#unauthorized)
+- [`404 - Manifest Label Not Found`](errors-errors_list#manifest_label_not_found)
+- [`404 - Manifest Not Found`](errors-errors_list#manifest_not_found)
+- [`404 - Repository Namespace Not Found`](errors-errors_list#repository_namespace_not_found)
+- [`404 - Repository Not Found`](errors-errors_list#repository_not_found)
 - [`500 - Internal Server Error`](errors-errors_list#internal-server-error)

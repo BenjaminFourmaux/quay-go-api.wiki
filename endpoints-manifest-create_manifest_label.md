@@ -36,5 +36,9 @@ Return an `HTTP 201 - Created` with the created [manifest label](models-manifest
 ```
 
 ## Errors
+- [`400 - Repository Invalid`](errors-errors_list#repository_invalid)
 - [`401 - Unauthorized`](errors-errors_list#unauthorized)
+- [`404 - Manifest Not Found`](errors-errors_list#manifest_not_found)
+- [`404 - Repository Namespace Not Found`](errors-errors_list#repository_namespace_not_found)
+- [`404 - Repository Not Found`](errors-errors_list#repository_not_found)
 - [`500 - Internal Server Error`](errors-errors_list#internal-server-error)
