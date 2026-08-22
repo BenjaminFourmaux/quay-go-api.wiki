@@ -44,5 +44,8 @@ Return an `HTTP 200` with the list of [tag](models-tag-tag)
 ```
 
 ## Errors
+- [`400 - Repository Invalid`](errors-errors_list#repository_invalid)
 - [`401 - Unauthorized`](errors-errors_list#unauthorized)
+- [`404 - Repository Namespace Not Found`](errors-errors_lis#repository_namespace_not_found)
+- [`404 - Repository Not Found`](errors-errors_list#repository_not_found)
 - [`500 - Internal Server Error`](errors-errors_list#internal-server-error)
