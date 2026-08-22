@@ -59,5 +59,11 @@ Return an `HTTP 200` with the created [Prototype](models-prototype-prototype)
 ```
 
 ## Errors
+- [`400 - Prototype Delegate Kind Invalid`](errors-errors_list#prototype_delegate_kind_invalid)
+- [`400 - Repository Permission Role Invalid`](errors-errors_list#repository_permission_role_invalid)
 - [`401 - Unauthorized`](errors-errors_list#unauthorized)
+- [`404 - Organization Not Found`](errors-errors_list#organization_not_found)
+- [`404 - Team Not Found`]
+- [`404 - User Not Found`](errors-errors_list#user_not_found)
+- [`409 - Prototype Already Exists`](errors-errors_list#prototype_already_exists)
 - [`500 - Internal Server Error`](errors-errors_list#internal-server-error)
